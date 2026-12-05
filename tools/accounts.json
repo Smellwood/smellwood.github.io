@@ -1,0 +1,15 @@
+{
+  "description": "Accounts and repositories tallied on the Smellwood Mbed TLS contribution progress page. Counts use per-repository GitHub APIs, not GitHub search. Add a login here to include it on the next refresh.",
+  "org_repos": [
+    ["Mbed-TLS", "mbedtls"],
+    ["Mbed-TLS", "TF-PSA-Crypto"],
+    ["Mbed-TLS", "mbedtls-framework"],
+    ["Mbed-TLS", "mbedtls-test"]
+  ],
+  "notes_repo": ["Smellwood", "mbedtls-integration-notes"],
+  "accounts": [
+    {"login": "Smellwood", "since": "2026-11-12T00:00:00-06:00"},
+    {"login": "doctor-elwood-phd", "since": "2026-11-12T00:00:00-06:00"},
+    {"login": "jimmy-james-jamesy", "since": "2026-12-05T00:00:00-06:00"}
+  ]
+}
